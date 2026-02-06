@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Checkpoints and model files
+checkpoints/
+*.pt
+*.pth
+
+# Large data files
+*.npz
+data/ionic_liquids_conformers.npz
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+wandb/
+
+# CheMixHub submodule (cloned separately)
+chemixhub/
